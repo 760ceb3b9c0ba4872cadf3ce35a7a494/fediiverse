@@ -9,6 +9,8 @@ fediiverse lets you access Mastodon and Fediverse from your Nintendo 3DS through
 
 fediiverse has been tested on original and New 3DS models and should work on all homebrewed Nintendo 3DS family systems!  
 
+[Watch a demo](https://wetdry.world/@760ceb3b9c0ba4872cadf3ce35a7a4/117655372211349869)
+
 **warning! fediiverse is beta software!! you have been warned! aaaaaaaahhhh!!!!**
 
 ## Get started
